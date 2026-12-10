@@ -36,6 +36,7 @@ pipelines.
 | <img src="https://github.com/bytedance.png?size=40" width="18" height="18" alt="" align="top" /> **[DeerFlow](https://github.com/bytedance/deer-flow)** `★81k` | ByteDance's long-horizon agent harness | [A broken dependency blocked every fresh setup](https://github.com/bytedance/deer-flow/pull/5087) |
 | <img src="https://github.com/docling-project.png?size=40" width="18" height="18" alt="" align="top" /> **[docling](https://github.com/docling-project/docling)** `★66k` | Document parsing for gen-AI pipelines | [Corrupted headers in parsed CSV output](https://github.com/docling-project/docling/pull/4098) · [Encoded files produced invalid WebVTT and lost the first heading](https://github.com/docling-project/docling/pull/4109) · [Every EBCDIC table came back holding every record](https://github.com/docling-project/docling/pull/4126) |
 | <img src="https://github.com/livekit.png?size=40" width="18" height="18" alt="" align="top" /> **[LiveKit Agents](https://github.com/livekit/agents)** `★14k` | Realtime voice AI agent framework | [API keys leaked into logs](https://github.com/livekit/agents/pull/7032) |
+| <img src="https://github.com/storytold.png?size=40" width="18" height="18" alt="" align="top" /> **[DesignCraft](https://github.com/storytold/designcraft)** `★5.5k` | Open-source page layout editor in pure Rust | [Page numbers in table cells printed as `#`](https://github.com/storytold/designcraft/pull/3738) · [Numbered lists restarted at 1 after every break](https://github.com/storytold/designcraft/pull/3740) · [Decimal tabs ignored in table cells](https://github.com/storytold/designcraft/pull/3741) · [Section numbers vanished from round badges](https://github.com/storytold/designcraft/pull/3743) · [Text ran over anchored charts](https://github.com/storytold/designcraft/pull/3745) · [Placed PDF charts cropped too tight](https://github.com/storytold/designcraft/pull/3748) · [Running-header styles lost their em-space breaks](https://github.com/storytold/designcraft/pull/3742) |
 | <img src="https://github.com/openlit.png?size=40" width="18" height="18" alt="" align="top" /> **[OpenLIT](https://github.com/openlit/openlit)** `★3k` | OpenTelemetry-native LLM observability | [Guardrails silently skipped on async calls](https://github.com/openlit/openlit/pull/1496) |
 | <img src="https://github.com/OpenHands.png?size=40" width="18" height="18" alt="" align="top" /> **[OpenHands SDK](https://github.com/OpenHands/software-agent-sdk)** `★1k` | Agent SDK behind OpenHands | [Reasoning traces leaked into generated titles](https://github.com/OpenHands/software-agent-sdk/pull/4703) |
 
@@ -47,13 +48,10 @@ pipelines.
 
 | Project | Fix |
 | :- | :- |
-| <img src="https://github.com/n8n-io.png?size=40" width="18" height="18" alt="" align="top" /> **[n8n](https://github.com/n8n-io/n8n)** `★203k` | [Fields named `toString` or `valueOf` returned JS internals, not data](https://github.com/n8n-io/n8n/pull/37359) |
-| <img src="https://github.com/BerriAI.png?size=40" width="18" height="18" alt="" align="top" /> **[LiteLLM](https://github.com/BerriAI/litellm)** `★57k` | [Chained gateways exposed no usable model list](https://github.com/BerriAI/litellm/pull/38557) |
 | <img src="https://github.com/run-llama.png?size=40" width="18" height="18" alt="" align="top" /> **[LlamaIndex](https://github.com/run-llama/llama_index)** `★52k` | [Text splitter breached its own chunk limit](https://github.com/run-llama/llama_index/pull/22859) |
-| <img src="https://github.com/mastra-ai.png?size=40" width="18" height="18" alt="" align="top" /> **[Mastra](https://github.com/mastra-ai/mastra)** `★28k` | [Memory timestamps wrong outside UTC servers](https://github.com/mastra-ai/mastra/pull/22590) |
 | <img src="https://github.com/Chainlit.png?size=40" width="18" height="18" alt="" align="top" /> **[Chainlit](https://github.com/Chainlit/chainlit)** `★12k` | [Unblocked the MCP 2.x upgrade](https://github.com/Chainlit/chainlit/pull/3030) |
+| <img src="https://github.com/open-telemetry.png?size=40" width="18" height="18" alt="" align="top" /> **[OpenTelemetry Python Contrib](https://github.com/open-telemetry/opentelemetry-python-contrib)** `★1k` | [Flaky Celery tests raced the span exporter](https://github.com/open-telemetry/opentelemetry-python-contrib/pull/5015) |
 | <img src="https://github.com/OpenHands.png?size=40" width="18" height="18" alt="" align="top" /> **[OpenHands SDK](https://github.com/OpenHands/software-agent-sdk)** `★1k` | [Concurrent tool calls corrupted each other’s working directory](https://github.com/OpenHands/software-agent-sdk/pull/4707) |
-| <img src="https://github.com/strands-agents.png?size=40" width="18" height="18" alt="" align="top" /> **[Strands Harness SDK](https://github.com/strands-agents/harness-sdk)** `★7k` | [File edits silently converted tabs to spaces](https://github.com/strands-agents/harness-sdk/pull/4051) · [Crash on location-source documents](https://github.com/strands-agents/harness-sdk/pull/4060) |
 
 -->
 
@@ -93,16 +91,6 @@ pipelines.
 
 <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most committed language" width="44%" />
 <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Most productive time of day" width="44%" /> -->
-
-<img src="https://streak-stats.demolab.com?user=aniketwaghh&theme=github-dark-blue&hide_border=true&border_radius=8&date_format=j%20M%5B%20Y%5D" alt="Contribution streak, current and longest" width="88%" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aniketwaghh/aniketwaghh/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aniketwaghh/aniketwaghh/output/github-snake.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/aniketwaghh/aniketwaghh/output/github-snake.svg" width="92%" />
-</picture>
-
-<br /><br />
 
 <a href="https://www.linkedin.com/in/aniket-s-wagh"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 <a href="mailto:contact.aniketwagh@gmail.com"><img src="https://img.shields.io/badge/Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Say hello by email" /></a>
